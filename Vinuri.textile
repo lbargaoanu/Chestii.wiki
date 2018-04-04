@@ -133,6 +133,7 @@
 # Chateau Belvue Cuvee Berenice Bordeaux 13% - fructat, nutty, bun spre f. bun
 # Solar de la Vega Rueda Vendimidia Seleccionada Cosecha 2014 Viura & Verdejo alb 12.5% - bun, oarecare
 # Castillo de Alcoy Valencia Gran Reserva 2009 Tempranillo - basic, bun
+# Castillo de Alcoy Valencia Reserva 2013 Tempranillo si Monastrell 13.5% - basic
 # Castillo de Alcoy Valencia Crianza 2013 Tempranillo si Monastrell 14% - soft, bun (place Misha)
 # Vinas Viejas de Paniza regiunea Carinena 2012 garnacha 14% - f. bun, cirese amare
 # Vina Albali regiunea Valdepenas Gran Reserva 2009 13% Tempranillo - soft, bun, mai bun fara mancare
