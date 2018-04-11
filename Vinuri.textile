@@ -184,6 +184,7 @@
 # Le Vieux Prieure Chateau de l'Orangerie Bordeaux Superieur 2015 12.5% - oarecare
 # Orvieto Classico 2016 Botte dei Conti Umbria 12.5% - alb, bun, crisp
 # Rosecreek Australia Shiraz 2016 13.5% - bun
+# Rosecreek Australia Chardonnay 2016 13% - bun, vag dulce
 # L'Enclos des Tuileries Alexis Laniesse 2016 Bordeaux 13% - bunicel
 # Viajero 2016 Chile Merlot 13% - bun
 # Ceptura Monogram Feteasca Neagra 2013 14.6% - f. bun
