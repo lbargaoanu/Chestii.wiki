@@ -193,3 +193,4 @@
 # Cour de Mandelotte Bordeaux Blanc 2016 11.5% - basic
 # Palomar Creek Sauvignon Blanc New Zealand 2016 12.5% - fruity, f. bun
 # Paco de Bispo Palmela DOC Branco 2017 12.5% - simplu, bun
+# Villa Bonaga Malbec Argentina Mendoza 2017 13% - bun
