@@ -58,6 +58,7 @@
 # Sikaru Relaxed Griffin 5.3% red ale - buna, place Misha
 # Sikaru Tropical Griffin 5.2% american pale ale - buna, cam amara
 # Sikaru Summer Ale pale ale 5.2% - buna, light
+# Sikaru Black Griffin Black IPA 5.5% - buna
 # Monteith's Southern Pale Ale New Zealand 4.6% - cu fruit zest, light, asa si asa
 # Deuchars IPA Caledonian Brewery Edinburgh 4.4% - buna
 # Belgoo Saisonneke 4.4% dry hopped - amara, hoppy, buna
