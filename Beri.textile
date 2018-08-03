@@ -116,3 +116,4 @@
 # Patos American Pale Ale 6.9% - basic
 # Perfektum Red Ale 5.5% - basic
 # Urban IPA Urban Brewery 6% - naspa
+# Pure C Hophead Brewing IPA 6.2% - f. buna
