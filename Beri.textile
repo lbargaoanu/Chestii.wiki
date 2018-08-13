@@ -99,6 +99,7 @@
 # Hophead Dark'Oh Robust Porter 5.7% - f. buna
 # Hophead Karma Double IPA 8.5% - f. buna
 # Hophead Pure C IPA 6.2% - f. buna
+# Hophead Opium IPA 6.5% - buna, amara
 # Alba Scots Pine Ale Williams Bro 7.5% - asa si asa
 # Impale IPA Williams Bro 5.5% - bunicica, amara
 # Carlow O'Hara's Hop Adventure Styrian Wolf Hop Single Hop IPA 5% - f. buna, amara
