@@ -94,6 +94,7 @@
 # Hop Hooligans Summer Punch Pale Ale 5% - citrice, buna
 # Hop Hooligans Royal Execution Extra Special Bitter 6.5% - buna
 # Hop Hooligans Chupacabra Spiced Stout 8% - f. buna, iute
+# Hop Hooligans Shady Sushi IPA 6.5% - f. buna
 # Ursa Amara Bere a la Cluj Bitter Ale 6.5% - buna
 # Gaura Neagra Bere a la Cluj Porter 5% - buna
 # Hophead Grozava Raspberry Wit 5.25% - zmeurica, de vara
