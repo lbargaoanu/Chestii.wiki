@@ -31,7 +31,7 @@
 # XX Bitter De Ranke 6.2% - belgian IPA, hoppy, bun
 # Wieze Tripel 8.5% - abbey tripel
 # Troubadour Magma 9% - belgian IPA, hoppy, f faina
-# Chantillon clasice Geuze - dur da bun; Faro - mai soft, cam fara personalitate; Kriek - acru, fructat, bun; Lambic - acrisor, bun
+# Cantillon clasice Geuze - dur da bun; Faro - mai soft, cam fara personalitate; Kriek - acru, fructat, bun; Lambic - acrisor, bun
 # Viven - imperial IPA, 8%, hoppy, faina
 # Band of Brothers from Senne - belgian ale, 4%, exclusively on draft at Moeder Lambic and at selected bars around the world
 # Saison Dupont 5.5% - hoppy, light, f faina
