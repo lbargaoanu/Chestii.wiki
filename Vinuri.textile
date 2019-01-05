@@ -122,7 +122,7 @@
 # Chateau Campillot Medoc 2009 - clasic, bun
 # Rosario Casa Ermelinda Freitas Portugalia DOC Setubal 2014 - f. bun, ciocolatiu
 # Serabel Cotes du Rhone 2013 13% - basic, mai bun cu mancare
-# Primitivo di Manduria Ca de Monaci 2013 14,5% - f. bun zice Toni
+# Primitivo di Manduria Ca de Monaci 2013 14,5% - f. bun zice Toni; 2017 bun
 # Negroamaro Salento Passito Ca de Monaci 2013 14% - f. bun, din struguri stafiditi, mai dulce
 # Vespral Cosecha Terra Alta 2011 Crianza Tempranillo Cabernet Sauvignon - soft, light, bun
 # Vespral Cosecha Terra Alta 2012 Reserva Tempranillo Garnacha 13% - simplu, bun
