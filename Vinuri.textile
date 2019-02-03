@@ -207,7 +207,7 @@
 # Taba Finca Bacara Monastrell 2015 Jumilla 14.5% - f. bun
 # Yeya Finca Bacara cupaj Moscatel Chardonnay 2017 13.5% - bun
 # Gaudenzio Teroldego Rotaliano Superiore Riserva 2014 12.5% - basic, bun
-# Freedom Blend Puricari 2017% cupaj rosu 14.5% - f. bun
+# Freedom Blend Purcari 2017% cupaj rosu 14.5% - f. bun
 # Gavi 2017 alb struguri Cortese 12% - oarecare
 # Jidvei Dry Muscat demisec 12% 2017 - basic
 # Varvaglione 12 e Mezzo Primitivo del Salento 12.5% - f. bun, nu asa bun ca Apollonio
