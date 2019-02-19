@@ -145,7 +145,7 @@
 # Cuatro Rayas 2015 Rueda 2015 Sauvignon Blanc 13% - bunicel
 # Baturrica Gran Reserva 2010 Tarragona 13% Tempranillo si CS - bunicel, vag dulce
 # Château de Viviers Chablis 2009 Lupé-Cholet Bourgogne Chardonnay - f. bun, crisp, lemony
-# Banfi Centine Toscana Rose 2011 cupaj Sangiovese Merlot CS - destul de sec, bun pentru un rose
+# Banfi Centine Toscana Rose 2011 Sangiovese Merlot CS - destul de sec, bun pentru un rose
 # Santa Margherita Chianti Classico 2007 13.5% - f. bun, sec, de decantat
 # Lamole di Lamole Chianti Classico Riserva 2007 13.5% - f. bun, sec, de decantat
 # Blume Pagos del Rey Rueda 2014 Verdejo & Viura - f. bun
