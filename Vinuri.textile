@@ -151,7 +151,7 @@
 # Blume Pagos del Rey Rueda 2014 Verdejo & Viura - f. bun
 # Banfi Chianti Classico 2009 13% - f. bun, de decantat
 # Lamole di Lamole Chianti Classico 2009 13.5% - bun
-# Monte Plogar Carinena Gran Reserva 2007 Cabernet Sauvignon Tempranillo Garnacha - bun, fara personalitate
+# Monte Plogar Carinena Gran Reserva 2007 CS Tempranillo Garnacha - bun, fara personalitate
 # Santa Margherita Malbech Lison Pramaggiore 2010 13.5% - f. bun, curgator
 # Santa Cristina Toscana IGT 2010 Antinori cupaj 13% - bun, curgator
 # Corvo Rosso Sicilia 2010 12.5% - basic fara mancare, apoi bun
