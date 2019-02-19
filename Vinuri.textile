@@ -182,7 +182,7 @@
 # Baron del Cega 2011 Reserva Valdepenas Tempranillo 13% - soft, bun
 # Bardolino Chiaretto Veneto Rose 2016 12% - basic, bun
 # Chemin des Papes Cotes du Rhone 14% - bun
-# Collines du Soleil 2015 Pays d'oc Domaine de Corneille Cabernet Sauvignon Syrah 13% - simplu, bun
+# Collines du Soleil 2015 Pays d'oc Domaine de Corneille CS Syrah 13% - simplu, bun
 # Le Vieux Prieure Chateau de l'Orangerie Bordeaux Superieur 2015 12.5% - oarecare
 # Orvieto Classico 2016 Botte dei Conti Umbria 12.5% - alb, bun, crisp
 # Rosecreek Australia Shiraz 2016 13.5% - bun
