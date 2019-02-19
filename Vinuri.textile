@@ -34,13 +34,13 @@
 # Tue Tierra Valle Central Chile - Cabernet Sauvignon - Merlot - ciudat, probabil semi-casat
 # Grand Vin de Bordeaux - Chateau Prieure de Blaignan Medoc 2011 - asa si asa
 # Grand Vin de Bordeaux - Bordeaux Superieur 1999 - asa si asa
-# Grand Vin de Bordeaux - L'Esprit de Bacchus - Chateau Barbot Litory - 2012 - n-o mers fara mancare, apoi bun
+# Grand Vin de Bordeaux - L'Esprit de Bacchus - Chateau Barbot Litory - 2012 - basic
 # Grand Vin de Bordeaux - Jean Degaves - 2008 - sec, bun
 # Grand Vin de Bordeaux - Reserve de Monsieur Louis - 2010 - sec, nutty, bun
 # Grand Vin de Bordeaux - Seignouret - 2011 - alb, bunicel, a 2-a oara bun; altadata iar bun;
 # Grand Vin de Bordeaux - Edouard d'Eck - Graves de Vayres 2011 - clasic, f. bun
 # Grand Vin de Bordeaux - Marquis de Sian 2012 - bunicel inspre bun
-# Grand Vin de Bordeaux - Chateau d'Orval 2015 90% Merlot 10% Cabernet Sauvignon 13.5% - bun
+# Grand Vin de Bordeaux - Chateau d'Orval 2015 90% Merlot 10% CS 13.5% - bun
 # Grand vin De Bordeaux - Chateau les Combes Cuvee Saint Louis 2014 13%  - bun, sec
 # Couleurs du Sud Languedoc 2008 Rose - bunicel, mai bun dupa ce sta deschis mai mult timp
 # Cepage Sauvignon 2007 - naspa
@@ -126,7 +126,7 @@
 # Negroamaro Salento Passito Ca de Monaci 2013 14% - f. bun, din struguri stafiditi, mai dulce
 # Vespral Cosecha Terra Alta 2011 Crianza Tempranillo Cabernet Sauvignon - soft, light, bun
 # Vespral Cosecha Terra Alta 2012 Reserva Tempranillo Garnacha 13% - simplu, bun
-# Senorio de los Llanos Valdepenas Reserva 2010 Tempranillo - soft, f. bun, ciocolatiu, mai bun fara mancare
+# Senorio de los Llanos Valdepenas Reserva 2010 Tempranillo - soft, f. bun, ciocolatiu
 # Primitivo di Manduria Fonte Frontini - f. bun
 # Bolgheri - f. bune
 # Seignouret Cuvee Speciale alb 12.5% - naspa
@@ -138,14 +138,14 @@
 # Castillo de Alcoy Valencia Reserva 2013 Tempranillo si Monastrell 13.5% - basic
 # Castillo de Alcoy Valencia Crianza 2013 Tempranillo si Monastrell 14% - soft, bun (place Misha)
 # Vinas Viejas de Paniza regiunea Carinena 2012 garnacha 14% - f. bun, cirese amare
-# Vina Albali regiunea Valdepenas Gran Reserva 2009 13% Tempranillo - soft, bun, mai bun fara mancare
+# Vina Albali regiunea Valdepenas Gran Reserva 2009 13% Tempranillo - soft, bun
 # Cepa Lebrel Rosado 2014 Rioja - basic, bun
 # Agoston Rose Garnacha & Cabernet regiunea Carinena 13.5% - bun
 # Gaillac Privilege Carte Noire 2010 12% - bunicel
 # Cuatro Rayas 2015 Rueda 2015 Sauvignon Blanc 13% - bunicel
 # Baturrica Gran Reserva 2010 Tarragona 13% Tempranillo si CS - bunicel, vag dulce
-# Château de Viviers Chablis 2009 Lupé-Cholet Bourgogne Chardonnay - f. bun, crisp, lemony, balanced
-# Banfi Centine Toscana Rose 2011 cupaj Sangiovese Merlot CS - destul de sec, f. bun pentru un rose :)
+# Château de Viviers Chablis 2009 Lupé-Cholet Bourgogne Chardonnay - f. bun, crisp, lemony
+# Banfi Centine Toscana Rose 2011 cupaj Sangiovese Merlot CS - destul de sec, bun pentru un rose
 # Santa Margherita Chianti Classico 2007 13.5% - f. bun, sec, de decantat
 # Lamole di Lamole Chianti Classico Riserva 2007 13.5% - f. bun, sec, de decantat
 # Blume Pagos del Rey Rueda 2014 Verdejo & Viura - f. bun
