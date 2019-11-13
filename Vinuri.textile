@@ -90,7 +90,7 @@
 # Trapiche Chardonnay 2012 - asa si asa
 # Ocean Point Shiraz Australia 2011 - asa si asa, simplu, taranesc
 # Santa Helena Chile 2014 Cabernet Sauvignon Valle Central - bun
-# Garnacha 100% Spania - asa si asa, soft, fructat, fara temperament, merge in cupaj
+# Garnacha 100% Spania - asa si asa, soft, fructat, fara temperament
 # La Cave d'Augustin Florent Languedoc 2013 - banal
 # La Cave d'Augustin Florent Bordeaux 2013 - banal
 # Castillo de Albai Crianza Rioja 2011 - tempranillo 100%, clasic, bun
