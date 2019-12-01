@@ -235,6 +235,7 @@
 # Gitana Merlot 2016 14% - f. bun
 # Aldegheri Amarone della Valpolicella Classico 2013 15% - bun, oarecare
 # Casal Garcia Vinho Verde Branco 2019 9.5% - bun, clasic
+# Gazela Vinho Verde Branco 2019 8.5% - bun, clasic
 # Bostavan Dor Rara Neagra Cabernet Sauvignon 2018 13.5% - bun
 # Bostavan Dor Rose Merlot Saperavi 2018 13.5% - bun
 # Gitana Rara Neagra 2016 14% - bun
