@@ -224,6 +224,7 @@
 # Crama Girboiu Tectonic Feteasca Neagra 2014 14.5% - simplu, bun
 # Crama Histria Ammos Rose Cabernet Sauvignon Merlot 2017 12% - bun
 # Crama Hermeziu C'est Soir Busuioacă de Bohotin Sec 2017 12% - bun, acid
+# Crama Hermeziu C'est Soir Feteasca Neagra Sec 2017 12.5% - bun, nu asa bun ca Busuioaca
 # Gramma Metaph Rose Merlot Feteasca Neagra 2018 12.9% - bun
 # Vila Zorilor Merlot 13.5% - bun, clasic
 # Vitis Metamorfosis Via Colțul Pietrei Sauvignon Blanc 2017 13.5% - f. bun
