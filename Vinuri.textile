@@ -7,6 +7,8 @@
 "vin":https://www.vivino.com/tenuta-argentiera-villa-donoratico-bolgheri/w/1135624
 "vin":https://www.vivino.com/gerardo-cesari-spa-amarone-della-valpolicella-classico/w/1136029?year=U.V.
 
+"vin":https://www.vivino.com/javier-sanz-viticultor-singular-v-malcorta-verdejo/w/3973507?year=U.V.
+
 # Umbra Moldova - demisec, rosu, merge
 # Castel Starmina Sauvignon Blanc 2011 - asa si asa
 # Domeniul Coroanei Segarcea Chardonnay 2011 - soft, aromat, fain
