@@ -5,6 +5,7 @@
 "vin":https://www.vivino.com/varvaglione-papale-primitivo-di-manduria-primitivo-di-manduria/w/1506422
 "vin":https://www.vivino.com/muga-seleccion-especial-reserva/w/7493?year=U.V.
 "vin":https://www.vivino.com/tenuta-argentiera-villa-donoratico-bolgheri/w/1135624
+"vin":https://www.vivino.com/gerardo-cesari-spa-amarone-della-valpolicella-classico/w/1136029?year=U.V.
 
 # Umbra Moldova - demisec, rosu, merge
 # Castel Starmina Sauvignon Blanc 2011 - asa si asa
