@@ -7,6 +7,7 @@
 "vin":https://www.vivino.com/tenuta-argentiera-villa-donoratico-bolgheri/w/1135624
 "vin":https://www.vivino.com/gerardo-cesari-spa-amarone-della-valpolicella-classico/w/1136029?year=U.V.
 
+"vin":https://www.vivino.com/joseph-drouhin-drouhin-vaudon-chablis-grand-cru-les-clos/w/24075
 "vin":https://www.vivino.com/javier-sanz-viticultor-singular-v-malcorta-verdejo/w/3973507?year=U.V.
 
 # Umbra Moldova - demisec, rosu, merge
