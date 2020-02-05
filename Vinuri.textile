@@ -12,6 +12,7 @@
 "vin":https://www.vivino.com/joseph-drouhin-drouhin-vaudon-chablis-grand-cru-les-clos/w/24075
 "vin":https://www.vivino.com/javier-sanz-viticultor-singular-v-malcorta-verdejo/w/3973507?year=U.V.
 "vin":https://www.vivino.com/pabiot-pouilly-fume/w/1216506?year=2017
+"vin": https://www.vivino.com/ktima-gerovassiliou-ktema-gerobasileiou-malagousia-single-vineyard/w/2134529
 "vin":https://www.vivino.com/michel-redde-et-fils-les-tuilieres-sancerre/w/1461032?year=U.V.
 
 # Umbra Moldova - demisec, rosu, merge
