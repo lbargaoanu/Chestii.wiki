@@ -1,5 +1,6 @@
 "vin":https://www.vivino.com/tenuta-ulisse-limited-edition-10-vendemmie-montepulciano-dabruzzo/w/6139455?year=U.V.
 "vin":https://www.vivino.com/varvaglione-cosimo-varvaglione-collezione-privata-primitivo-di-manduria/w/4291453
+"vin":https://www.vivino.com/varvaglione-papale-linea-oro-primitivo-di-manduria/w/1202838
 "vin":https://www.vivino.com/atalaya-almansa-alaya-tierra-old-vines-vieilles-vignes-almansa/w/3772025?year=U.V.
 "vin":https://www.vivino.com/tenuta-ulisse-amaranta-montepulciano-d-abruzzo/w/1214739?year=U.V.
 "vin":https://www.vivino.com/varvaglione-papale-primitivo-di-manduria-primitivo-di-manduria/w/1506422
