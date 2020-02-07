@@ -7,6 +7,7 @@
 "vin":https://www.vivino.com/muga-seleccion-especial-reserva/w/7493?year=U.V.
 "vin":https://www.vivino.com/tenuta-argentiera-villa-donoratico-bolgheri/w/1135624
 "vin":https://www.vivino.com/gerardo-cesari-spa-amarone-della-valpolicella-classico/w/1136029?year=U.V.
+"vin":https://www.vivino.com/tenuta-san-guido-guidalberto/w/5080?year=U.V.#vintageListSection
 
 "vin":https://www.vivino.com/ktima-gerovassiliou-ktema-gerobasileiou-viognier/w/1123733?year=U.V.
 "vin":https://www.vivino.com/ktima-gerovassiliou-ktema-gerobasileiou-sauvignon-blanc-fume/w/1123729?year=U.V.
