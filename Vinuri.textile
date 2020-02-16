@@ -117,7 +117,7 @@
 # Apollonio Salice Salentino Bianco 13% 2015 - bun, ciudatel
 # Apollonio Elfo Primitivo 13% - basic, bunicel
 # Apollonio Elfo Negroamaro 13% - f. bun, cirese amare
-# Apollonio Mani del Sud Squinzano 14% 2014 Negroamaro 70% Sangiovese 15% Malvasia Nera 15% - f. bun, curgator
+# Apollonio Mani del Sud Squinzano 14% 2014 Negroamaro 70% Sangiovese 15% Malvasia Nera 15% - f. bun, cirese amare, curgator
 # Apollonio Divoto Copertino Rosso 2009 Negroamaro 70%, Montepulciano 30% 14.5% - f. bun
 # Chateau Campillot Medoc 2009 - clasic, bun
 # Rosario Casa Ermelinda Freitas Portugalia DOC Setubal 2014 - f. bun, ciocolatiu
