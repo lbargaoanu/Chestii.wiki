@@ -262,4 +262,4 @@
 # Purcari Sauvignon Blanc 2019 13.5% - f. bun
 # Purcari Cabernet Sauvignon 2018 14% - bun spre f. bun
 # Medici Riccardi Chianti Classico Riserva 2015 13.5% - basic, bun
-# Torres Vina Esmeralda 2018 Moscatel de Alejandria & Gewürztraminer - bun spre f. bun
+# Torres Vina Esmeralda 2018 Moscatel de Alejandria & Gewürztraminer 11.5% - bun spre f. bun
