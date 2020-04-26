@@ -261,5 +261,6 @@
 # Purcari Chardonnay 2019 13.5% - bun
 # Purcari Sauvignon Blanc 2019 13.5% - f. bun
 # Purcari Cabernet Sauvignon 2018 14% - bun spre f. bun
+# Purcari Maluri de Prut 2016 Feteasca Neagra Rara Neagra 13% - oarecare
 # Medici Riccardi Chianti Classico Riserva 2015 13.5% - basic, bun
 # Torres Vina Esmeralda 2018 Moscatel de Alejandria & Gewürztraminer 11.5% - bun spre f. bun
