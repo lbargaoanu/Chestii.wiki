@@ -93,6 +93,7 @@
 # Garnacha 100% Spania - asa si asa, soft, fructat, fara temperament
 # La Cave d'Augustin Florent Languedoc 2013 - banal
 # La Cave d'Augustin Florent Bordeaux 2013 - banal
+# La Cave d'Augustin Florent Bourgogne Pinot Noir 2017 12.5% - basic
 # Castillo de Albai Crianza Rioja 2011 - tempranillo 100%, clasic, bun
 # Albarino Rias Baixas Salneval 2014 - alb, bun
 # Azumbre Verdejo 2014 Rueda - alb, bun, aproape deosebit
