@@ -272,5 +272,5 @@
 # Cricova Prestige Codru Merlot Cabernet Sauvignon 2017 14% - bun
 # Casa Defra 1908 Rose Pinot Grigio Delle Venezie 12% - bun, mai bun ca Esmeralda rose
 # Gitana Cabernet Sauvignon 2017 14% - f. bun, nu asa bun ca merlot
-# Rosu de Gitana Cabernet Sauvignon Rara Neagra 2017 13.5% - bun, mai soft decat Cabernet Sauvignon
+# Rosu de Gitana Cabernet Sauvignon Rara Neagra 2017 13.5% - bun, mai soft decat CS
 # Alira Tribes Cuvee 2015 Cabernet Sauvignon Merlot 13.5% - basic
