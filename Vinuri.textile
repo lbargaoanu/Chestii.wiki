@@ -205,8 +205,10 @@
 # Cimarosa Sauvignon Blanc 2017 Marlborough New Zealand 12.5% - fruity, f. bun
 # Eclipse Cupaj Rosu 2015 Crama Basilescu 14.5% - bun, basic
 # Cimarosa Malbec 2017 Argentina - basic
-# Taba Finca Bacara Monastrell 2015 Jumilla 14.5% - f. bun
-# Yeya Finca Bacara cupaj Moscatel Chardonnay 2017 13.5% - bun
+# Finca Bacara Taba Monastrell 2015 Jumilla 14.5% - f. bun
+# Finca Bacara Time Waits 2017 Monastrell Jumilla 14% - f. bun, nu asa fin ca Taba
+# Finca Bacara Yeya cupaj Moscatel Chardonnay 2017 13.5% - bun
+# Finca Bacara 3015 Monastrell Ecologico 2015 Jumilla 14% – bun
 # Gaudenzio Teroldego Rotaliano Superiore Riserva 2014 12.5% - basic, bun
 # Freedom Blend Purcari 2017 cupaj rosu 14.5% - f. bun
 # Gavi 2017 alb struguri Cortese 12% - oarecare
@@ -214,10 +216,8 @@
 # Varvaglione 12 e Mezzo Primitivo del Salento 12.5% - f. bun, nu asa bun ca Apollonio
 # Château Vartely Individo Fetească Neagră 2017 14% - f. bun, alta sticla nu asa bun
 # Javier Sanz Viticultor Verdejo 2017 13% - f. bun, cel mai bun verdejo
-# 3015 Monastrell Ecologico Finca Bacara 2015 Jumilla 14% – bun
 # Prince Mircea Vinarte Merlot 2016 14% - f. bun, place Misha; alta sticla, basic
 # Alira Cuvee 2013 cupaj Feteasca Neagra, Merlot si CS 14.3% - bun, interesant, place Misha
-# Time Waits Finca Bacara 2017 Monastrell Jumilla 14% - f. bun, nu asa fin ca Taba
 # Cricova Shiraz Limited Edition 2017 13% - bun, interesant, spicy aftertaste, place Misha
 # Caii de la Letea Feteasca Neagra 13% - simplu, bun
 # Gitana Saperavi 2015 - f. bun
