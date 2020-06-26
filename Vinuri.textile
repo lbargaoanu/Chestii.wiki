@@ -276,4 +276,5 @@
 # Alira Tribes Cuvee 2015 Cabernet Sauvignon Merlot 13.5% - basic
 # Tohani Siel Alb 2019 cupaj 14% - bun, stil New World
 # Kazayak Viorica 2020 13.5% - bun, spre f. bun, aromat, gen Muscat
-# Contessa Carola Primitivo di Manduria 2017 14.5% - bun, spre f. bun, cam soft 
+# Contessa Carola Primitivo di Manduria 2017 14.5% - bun, spre f. bun, cam soft
+# Individo Feteasca Regala Riesling 2017 13.5% - bun
