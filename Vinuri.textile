@@ -240,6 +240,7 @@
 # Gazela Vinho Verde Branco 2019 8.5% - bun, clasic
 # Bostavan Dor Rara Neagra Cabernet Sauvignon 2018 13.5% - bun
 # Bostavan Dor Rose Merlot Saperavi 2018 13.5% - bun
+# Bostavan Dor Traminer Chardonnay 2018 13.5% - basic
 # Gitana Rara Neagra 2016 14% - bun
 # Individo Red Blend Chateau Vartely 2016 14% - oarecare
 # Sarica Niculitel Caii de la Letea Rose sec Merlot Shyrah Pinot Noir 13% 2018 - oarecare
