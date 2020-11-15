@@ -96,6 +96,7 @@
 # Hop Hooligans Chupacabra Spiced Stout 8% - f. buna, iute
 # Hop Hooligans Shady Sushi IPA 6.5% - f. buna
 # Hop Hooligans Stress Less DDH New England IPA 6% - f. buna
+# Hop Hooligans Nothing is Random DDH Double IPA 8% - f. buna, mai aromata
 # Ursa Amara Bere a la Cluj Bitter Ale 6.5% - buna
 # Gaura Neagra Bere a la Cluj Porter 5% - buna
 # Hophead Grozava Raspberry Wit 5.25% - zmeurica, de vara
