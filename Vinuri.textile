@@ -258,7 +258,7 @@
 # DAC Rezerv 50% Cabernet Sauvignon 25% Merlot 25% Saperavi 2015 13.5% - f. bun
 # Jasci & Marchesani Janú Montepulciano d'Abruzzo 2015 15.5% - f. bun, deosebit
 # Caii de la Letea Cabernet Sauvignon 2019 13.5% - simplu, bun
-# Purcari Traminer 2018 13% - f. bun
+# Purcari Traminer 2018 13% - f. bun; 2019 - oarecare
 # Purcari Malbec 2018 13% - f. bun
 # Purcari Freedom Blend 2017 cupaj rosu 14.5% - f. bun
 # Purcari Chardonnay 2019 13.5% - bun
