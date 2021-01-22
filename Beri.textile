@@ -93,6 +93,7 @@
 # Hop Hooligans Crowd Control 6% IPA - buna
 # Hop Hooligans Summer Punch Pale Ale 5% - citrice, buna
 # Hop Hooligans Royal Execution Extra Special Bitter 6.5% - buna
+# Hop Hooligans Royal Execution Modern Bitter 6.5% - buna
 # Hop Hooligans Chupacabra Spiced Stout 8% - f. buna, iute
 # Hop Hooligans Shady Sushi IPA 6.5% - f. buna
 # Hop Hooligans Stress Less DDH New England IPA 6% - f. buna
