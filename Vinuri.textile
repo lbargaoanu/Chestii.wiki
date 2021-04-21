@@ -271,6 +271,7 @@
 # Purcari Vinohora 2018 Malbec Rara Neagra 14% - bun
 # Purcari Merlot 2018 14% - bun, oarecare
 # Purcari Pinot Noir 2019 13% - oarecare
+# Negru de Purcari 55% Cabernet 40% Saperavi 5% Rara Neara 2018 14% - f. bun
 # Medici Riccardi Chianti Classico Riserva 2015 13.5% - basic, bun
 # Torres Vina Esmeralda alb 2018 Moscatel de Alejandria & Gewürztraminer 11.5% - bun spre f. bun
 # Torres Vina Esmeralda rose 2019 Garnacha Tinta 12.5% - bun
