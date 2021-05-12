@@ -314,5 +314,6 @@
 # Marques de Borba Tinto Alentejo cupaj portughez 2019 14% - bun
 # Gran Appasso Rosso Puglia Negroamaro Syrah Cabernet 14.5% 2019 - f. bun
 # Mariana Rocim Branco Alentejo cupaj portughez 2019 12% - bun
+# Mariana Rocim Rose Alentejo cupaj portughez 2019 12.5% - basic, bun
 # Masca del Tacco Zinfandel Old Vines 2019 14% - f. bun
 # La Bollina Zenas Primitivo 2018 14% - f. bun, nu asa bun ca Old Vines
