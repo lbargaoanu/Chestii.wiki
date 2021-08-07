@@ -286,6 +286,7 @@
 # Kazayak Viorica 2019 13.5% - bun, spre f. bun, aromat, gen Muscat
 # Contessa Carola Primitivo di Manduria 2017 14.5% - bun, spre f. bun, cam soft
 # Individo Feteasca Regala Riesling 2017 13.5% - bun
+# Domeniile Davidescu Viorica Pinot Grigio 2019 12.5% - bun
 # Domeniile Davidescu Sauvignon Blanc Riesling 2019 12.5% - bun
 # Domeniile Davidescu Aligoté Muscat Ottonel 2019 12.5% - bun, nu asa bun ca SB+R
 # Domeniile Davidescu Sorginte Rose Merlot 2019 13% - dulce, naspa
@@ -315,6 +316,7 @@
 # Negrini Sauvignon Blanc Feteasca Regala 13% 2017 - bun
 # Marques de Borba Tinto Alentejo cupaj portughez 2019 14% - bun
 # Gran Appasso Rosso Puglia Negroamaro Syrah Cabernet 14.5% 2019 - f. bun
+# Mariana Rocim Tinto Alentejo cupaj portughez 2019 14% – bun
 # Mariana Rocim Branco Alentejo cupaj portughez 2019 12% - bun
 # Mariana Rocim Rose Alentejo cupaj portughez 2019 12.5% - basic, bun
 # Masca del Tacco Zinfandel Old Vines 2019 14% - f. bun
