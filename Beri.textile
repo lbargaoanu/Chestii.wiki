@@ -135,3 +135,5 @@
 # Wicked Barrel Piece of cake Imperial Porter 11.5% - buna, spiced
 # Capra Noastra Alba 6.5% - buna
 # 1717 Red Ale 5.4% - buna, vag dulce
+# Stone IPA 6.9% - buna
+# Stone Pale Ale 5.4% - buna
