@@ -326,4 +326,5 @@
 # Gramofon Chardonnay 2019 13% - basic
 # Ovidiu Merlot Feteasca Negra 2019 14% - basic
 # Reguta Carant cupaj Merlot, Cabernet Sauvignon, Refosco 2018 14% - f. bun, aduce cu Merlot de la Gitana
+# Reguta Temporale cupaj Merlot, Cabernet Sauvignon 2018 14% - f. bun
 # Vesevo Greco di Tufo 2020 12% alb - f. bun
