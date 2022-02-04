@@ -309,7 +309,7 @@
 # Varvaglione 12 e Mezzo Malvasia Bianca del Salento 2019 12.5% - bun
 # Bucium Poem Feteasca Neagra 2016 13% - basic
 # Susumaniello Masca del Tacco Puglia 2019 14.5% - f. bun
-# Aurelia Vișinescu Arbora Syrah Cabernet Sauvignon Reserva 2017 14% - f. bun, nu asa bun ca Aurore
+# Aurelia Vișinescu Arbora Syrah Cabernet Sauvignon Reserva 2017 14% - f. bun, nu asa bun ca Aurore; 2018 bun
 # Mimi Rosu de Bulboaca Cabernet Sauvignon Merlot Malbec 2016 14% - f. bun
 # Mimi Rose de Bulboaca Pinot Noir Cabernet Sauvignon 2019 14% - bun, place Misha
 # Negrini Sauvignon Blanc Feteasca Regala 13% 2017 - bun
