@@ -342,7 +342,7 @@
 # Paololeo Passo Barone 2019 Primitivo Sangiovese Merlot 14.5% - bun, interesant
 # Danie de Wet Limestone Hill Chardonnay 2019 13.5% - bun
 # Mosia de la Tohani Shiraz 2019 demisec 14% - cam soft, bun
-# Crama Trantu Noblesse Pinot Noir Rose 2020 12% - bun
+# Crama Trantu Noblesse Pinot Noir Rose 2020 12% - basic, bun
 # San Marzano Talo Malvasia Nera 2019 13.5% - f. bun
 # San Marzano Talo Negroamaro 2019 13.5% - f. bun
 # Emporium Appassimento 2020 14.5% Primitivo Negroamaro - f. bun
