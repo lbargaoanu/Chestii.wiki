@@ -362,4 +362,5 @@
 # Cave de Tain Les Petites Cabanes Cornas Shiraz 2014 13% - bun
 # Herdade de São Miguel Colheita Seleccionada White cupaj 2019 12.5% - bun, mai aparte
 # Enoitalia She's always rose Pinot Noir 2021 11.5% - bun
-# Château Grand Corbin Saint-Émilion Grand Cru Merlot Cabernet Franc Cabernet Sauvignon 2016 14.5% - f. bun, greu
+# Château Grand Corbin Saint-Émilion Grand Cru Merlot Cabernet Franc Cabernet Sauvignon 2016 14.5% - f. bun, 
+# Wine Crime Rose Merlot Cabernet Sauvignon Syrah 13% - basic, bun
