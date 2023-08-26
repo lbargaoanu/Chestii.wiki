@@ -365,3 +365,4 @@
 # Château Grand Corbin Saint-Émilion Grand Cru Merlot Cabernet Franc Cabernet Sauvignon 2016 14.5% - f. bun, greu
 # Wine Crime Ceptura Rose Merlot Cabernet Sauvignon Syrah 2021 13% - basic, bun
 # Domaines Vinsmoselle Luxembourg Cotes de Remich Riesling 2019 12% - basic
+# Le Nez Moments Viognier 2021 13% - bun
