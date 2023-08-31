@@ -366,4 +366,4 @@
 # Wine Crime Ceptura Rose Merlot Cabernet Sauvignon Syrah 2021 13% - basic, bun
 # Domaines Vinsmoselle Luxembourg Cotes de Remich Riesling 2019 12% - basic
 # Le Nez Moments Viognier 2021 13% - bun
-# Domaines Schlumberger Les Princes Abbés Riesling Alsace 2021 12% - bun
+# Domaines Schlumberger Les Princes Abbés Riesling Alsace 2021 12.5% - bun
