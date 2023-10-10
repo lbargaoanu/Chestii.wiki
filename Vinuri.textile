@@ -368,4 +368,4 @@
 # Le Nez Moments Viognier 2021 13% - bun
 # Domaines Schlumberger Les Princes Abbés Riesling Alsace 2021 12.5% - bun
 # Zuccardi Tito Malbec Cabernet Sauvignon Ancelotta Argentina 2015 13.5% - bun
-# Koyle Cabernet Sauvignon Single Vineyard Reserva 2016 14% Chile - bun, particular
+# Koyle Cabernet Sauvignon Single Vineyard Reserva 2016 14% Chile - bun, particular, coacaze
