@@ -373,4 +373,4 @@
 # San Martino Pinot Grigio Delle Venezie 2022 12.5% - oarecare
 # Grande Alberone Zinfandel Platinum Collection 2022 15% - f. bun, ca appassito, scump
 # Tinazzi Duca di Carosino Sangiovese Primitivo 2021 13% - simplu, bun
-# Vitis Nostra Nero D'Avola 2021 13% - basic
+# Vitis Nostra Nero d'Avola 2021 13% - basic
