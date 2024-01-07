@@ -376,4 +376,5 @@
 # Vitis Nostra Nero d'Avola 2021 13% - basic
 # Chateau Vartely Individo Saperavi 2019 13.5% - f. bun
 # Finca Antigua Crianza Unico 2016 Tempranillo Cabernet Sauvignon Merlot Shyraz 13.5% - f. bun
+# Finca Antigua Crianza Syrah 2018 - bun
 # Quinta da Folgorosa Branco 2020 Sauvignon Blanc Viosinho Arinto dos Açores 12.5% - basic
