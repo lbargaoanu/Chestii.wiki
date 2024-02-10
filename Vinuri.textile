@@ -379,3 +379,4 @@
 # Finca Antigua Crianza Syrah 2018 - bun
 # Quinta da Folgorosa Branco 2020 Sauvignon Blanc Viosinho Arinto dos Açores 12.5% - basic
 # Talamonti Moda 2021 Montepulciano d'Abruzzo 13.5% - bun
+# Fazio Castelmedio Nerello Mascalese 2019 13% - bun
