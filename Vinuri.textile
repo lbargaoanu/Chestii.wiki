@@ -293,7 +293,7 @@
 # Domeniile Davidescu Cabernet Sauvignon Feteasca Neagra 2017 13.5% - bun, oarecare
 # Domeniile Davidescu Rara Neagra Saperavi 2017 13.5% - bun
 # Domeniile Davidescu Viorica Pino Grigio 2019 12.5% - bun, nu merge cu mancare
-# Casillero del Diablo Reserva Privada Cabernet Sauvignon 2017 13.5% - bun, spre f. bun
+# Casillero del Diablo Reserva Privada Cabernet Sauvignon 2017 2019 13.5% - bun, spre f. bun
 # Gérard Bertrand Minervois La Livinière Domaine des Garennes Syrah Carignan Grenache 2017 14% - f. bun, interesant
 # Marqués de Riscal Reserva Rioja 2015 93% tempranillo 7% graciano 14% - f. bun
 # Avincis Cramposie Selectionata 2019 13% - bun
