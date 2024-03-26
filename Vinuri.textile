@@ -386,4 +386,4 @@
 # Vesevo Falanghina 13.5% - bun
 # San Martino Brut Glera 11% - bun
 # Vina Bujanda Tinto Organic Rioja Tempranillo 2018 13.5% - bun
-# Vila Jardim Colheita Seleccionada Merlot Shyraz Touriga Nacional 2020 14% - bun
+# Vila Jardim Colheita Seleccionada Merlot Shiraz Touriga Nacional 2020 14% - bun
