@@ -243,7 +243,7 @@
 # Bostavan Dor Traminer Chardonnay 2018 13.5% - basic
 # Gitana Rara Neagra 2016 14% - bun
 # Individo Red Blend Chateau Vartely 2016 14% - oarecare
-# Sarica Niculitel Caii de la Letea Rose sec Merlot Shyrah Pinot Noir 13% 2018 - oarecare
+# Sarica Niculitel Caii de la Letea Rose sec Merlot Shyrah Pinot Noir 13% 2018 - oarecare; 2023 naspa
 # Tormaresca Pietrabianca Castel del Monte Chardonnay 2013 13% - bun spre f. bun
 # Crama Atelier Charme de la Mer Traminer 2015 13% - bun, cam fruity
 # Masseria Altemura Sasseo Primitivo Salento 2014 14.5% - bun
