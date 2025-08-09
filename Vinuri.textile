@@ -404,6 +404,7 @@
 # Purcari Sapiens Cabernet Sauvignon 2018 13.5% - f. bun
 # Mimi Isterie cupaj 2019 14% - bun, interesant
 # Finca Fella Altado Monastrell 2021 15% - f. bun
+# Finca Fella Cala Rey Tinto Tempranillo Shiraz 2021 14% - bun, spre f. bun
 # Paul Mas Arrogant Frog Croak Rotie 2020 Syrah Viognier 13.5% - bun
 # Paul Mas Arrogant Frog Ribet Red 2021 Cabernet Sauvignon Merlot 13.5% - bun, greu
 # Spinelli La Tessa Montepulciano d’Abruzzo 90% Sangiovese 10% 2022 13.5% - bun
